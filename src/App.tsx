@@ -36,6 +36,21 @@ export const App = () => {
         <TabButton active={tab === "demo"} onClick={() => setTab("demo")}>
           Live demo
         </TabButton>
+        <a
+          href="https://github.com/concept-collection/remote-hdf5-lazy-read"
+          target="_blank"
+          rel="noopener noreferrer"
+          style={{
+            marginLeft: "auto",
+            alignSelf: "center",
+            color: "#1f6feb",
+            fontSize: 14,
+            fontWeight: 600,
+            textDecoration: "none",
+          }}
+        >
+          Source ↗
+        </a>
       </nav>
       <div style={{ paddingTop: 20 }}>
         {tab === "about" ? <MarkdownPage /> : <Demo />}

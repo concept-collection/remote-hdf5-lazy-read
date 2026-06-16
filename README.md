@@ -5,6 +5,9 @@ large [NWB](https://www.nwb.org/) files directly in the browser, pulling data ou
 of HDF5 files that live on remote storage without downloading them in full and
 without any backend server.
 
+The source code for this demo is at
+[concept-collection/remote-hdf5-lazy-read](https://github.com/concept-collection/remote-hdf5-lazy-read).
+
 The [live demo](?#demo) opens one NWB file from
 [DANDI dandiset 000986](https://dandiarchive.org/dandiset/000986) (recordings from
 mouse auditory cortex) straight from DANDI's S3 bucket. It reads the session
